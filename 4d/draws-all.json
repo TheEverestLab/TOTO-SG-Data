@@ -1,8 +1,81 @@
 {
   "gameType": "4D",
-  "lastUpdated": "2026-11-28T18:50:30.408+08:00",
-  "totalDraws": 610,
+  "lastUpdated": "2026-11-29T18:58:33.457+08:00",
+  "totalDraws": 611,
   "draws": [
+    {
+      "id": "4D-5568",
+      "gameType": "4D",
+      "drawNumber": 5568,
+      "drawDate": "2026-11-29",
+      "winningNumbers": [
+        7981
+      ],
+      "firstPrize": "7981",
+      "secondPrize": "5810",
+      "thirdPrize": "3715",
+      "starterPrizes": [
+        "1052",
+        "1331",
+        "1878",
+        "2829",
+        "3494",
+        "4098",
+        "4538",
+        "6764",
+        "7176",
+        "7527"
+      ],
+      "consolationPrizes": [
+        "1064",
+        "1078",
+        "1217",
+        "1242",
+        "2592",
+        "2664",
+        "4377",
+        "5469",
+        "6782",
+        "8849"
+      ],
+      "prizes": [
+        {
+          "group": 1,
+          "prizeType": "1st Prize",
+          "prizeAmount": 2000,
+          "numberOfWinners": 1,
+          "shareAmount": 2000
+        },
+        {
+          "group": 2,
+          "prizeType": "2nd Prize",
+          "prizeAmount": 1000,
+          "numberOfWinners": 1,
+          "shareAmount": 1000
+        },
+        {
+          "group": 3,
+          "prizeType": "3rd Prize",
+          "prizeAmount": 490,
+          "numberOfWinners": 1,
+          "shareAmount": 490
+        },
+        {
+          "group": 4,
+          "prizeType": "Starter Prize",
+          "prizeAmount": 250,
+          "numberOfWinners": 10,
+          "shareAmount": 250
+        },
+        {
+          "group": 5,
+          "prizeType": "Consolation Prize",
+          "prizeAmount": 60,
+          "numberOfWinners": 10,
+          "shareAmount": 60
+        }
+      ]
+    },
     {
       "id": "4D-5567",
       "gameType": "4D",
@@ -44527,7 +44600,7 @@
     }
   ],
   "nextDraw": {
-    "nextDrawDate": "Sun, 29 Nov 2026",
+    "nextDrawDate": "Wed, 2 Dec 2026",
     "nextDrawTime": "18:30",
     "nextDrawEstimatedJackpot": null
   }
