@@ -1,6 +1,6 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2026-12-03T22:45:53.829+08:00",
+  "lastUpdated": "2026-12-04T01:07:46.733+08:00",
   "totalDraws": 409,
   "draws": [
     {
@@ -26,7 +26,15 @@
           "prizeAmount": 12386805,
           "numberOfWinners": 1,
           "shareAmount": 12386805,
-          "winningOutlets": []
+          "winningOutlets": [
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            }
+          ]
         },
         {
           "group": 2,
@@ -34,7 +42,365 @@
           "prizeAmount": 1404249,
           "numberOfWinners": 21,
           "shareAmount": 66869,
-          "winningOutlets": []
+          "winningOutlets": [
+            {
+              "outletName": "Singapore Pools Lorong 25A Geylang Branch",
+              "outletAddress": "62 Lorong 25A Geylang Road",
+              "betType": "QuickPick System 9",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick System 8",
+              "purchaseMethod": "Online",
+              "shareCount": 2
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick System 8",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "NTUC FairPrice Changi Business Park",
+              "outletAddress": "8 Changi Business Park Avenue 1 #01-51/#02-51",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "NTUC FairPrice Hillion Mall",
+              "outletAddress": "17 Petir Road #B2-67 Hillion Mall",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools People's Park Centre (Chinatown) Branch",
+              "outletAddress": "101 Upper Cross Street #01-12 People's Park Centre",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "NTUC FairPrice NEX",
+              "outletAddress": "23 Serangoon Central #03-42 NEX",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Sheng Siong Rivervale Mall",
+              "outletAddress": "Rivervale Mall/ 11 Rivervale Crescent #03-01",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Cheong Chin Nam Road Branch",
+              "outletAddress": "5 Cheong Chin Nam Road",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Tong Aik Huat",
+              "outletAddress": "Block 685 Hougang Street 61 #01-160",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "System 10",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "System 10",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "System 7",
+              "purchaseMethod": "Online",
+              "shareCount": 2
+            },
+            {
+              "outletName": "Seng Yeok Chan Agency",
+              "outletAddress": "Block 338 Ang Mo Kio Avenue 1 #01-1657",
+              "betType": "Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Online",
+              "shareCount": null
+            },
+            {
+              "outletName": "Cheng Chew Wah Agency",
+              "outletAddress": "Marine Terrace - Block 58 Marine Terrace #01-47",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Cheng Chew Wah Agency",
+              "outletAddress": "Sims Place - Block 47 Sims Place #01-177",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Chong Hoe Tong",
+              "outletAddress": "Block 21 Lorong 7 Toa Payoh #01-290",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Clifford Gift Shop",
+              "outletAddress": "Block 532 Ang Mo Kio Avenue 10 #01-2459",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Dawn Florist",
+              "outletAddress": "21 Hougang Street 51 #01-04A Hougang Green Shopping Mall",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Dawn Florist",
+              "outletAddress": "Aljunied Avenue 2 - Block 119 Aljunied Avenue 2 #01-78",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Gerk Chwee Trading",
+              "outletAddress": "4 Kensington Park Road",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Li Li Cheng Supermarket (Punggol) Pte Ltd",
+              "outletAddress": "Block 273C Punggol Place #01-884",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Boon Lay Place",
+              "outletAddress": "221 Boon Lay Place #02-200 Boon Lay Shopping Complex",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Marine Parade Central",
+              "outletAddress": "6 Marine Parade Central",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Paya Lebar Quarter",
+              "outletAddress": "10 Paya Lebar Road #B2-09 Paya Lebar Quarter",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Thomson Plaza",
+              "outletAddress": "301 Upper Thomson Road #03-36/37 Thomson Plaza",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Ang Mo Kio N7 Branch",
+              "outletAddress": "Block 726 Ang Mo Kio Avenue 6 #01-4158",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Bencoolen Branch",
+              "outletAddress": "180 Bencoolen Street #01-59 The Bencoolen",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Circuit Road 88 Branch",
+              "outletAddress": "Block 88 Circuit Road #01-961",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Jurong West N2 Branch",
+              "outletAddress": "Block 276 Jurong West Street 25 #01-05",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Lucky Plaza Branch",
+              "outletAddress": "304 Orchard Road #B1-91/92 Lucky Plaza",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Tan Ah Leck Trading",
+              "outletAddress": "Bukit Batok Street 11 - Block 151 Bukit Batok Street 11 #01-254",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Tan Wee Fong Trading",
+              "outletAddress": "Block 24 Bendemeer Road #01-529",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Tong Aik Huat",
+              "outletAddress": "Block 685 Hougang Street 61 #01-160",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Online",
+              "shareCount": null
+            },
+            {
+              "outletName": "Fatt Chye Heng Trading",
+              "outletAddress": "Block 7 Hougang Avenue 3 #01-48",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Jurong Point",
+              "outletAddress": "63 Jurong West Central 3 #03-01 Jurong Point",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice NEX",
+              "outletAddress": "23 Serangoon Central #03-42 NEX",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Toa Payoh HDB Centre",
+              "outletAddress": "500 Lorong 6 Toa Payoh #B1-32/#01-33 HDB Centre",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Sheng Siong Woodlands Drive 16",
+              "outletAddress": "Block 573 Woodlands Drive 16 #02-01",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Bukit Batok Central Branch",
+              "outletAddress": "Block 642 Bukit Batok Central #01-54/56 (part of)",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Circuit Road 88 Branch",
+              "outletAddress": "Block 88 Circuit Road #01-961",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Clementi Town Centre Branch",
+              "outletAddress": "Block 446 Clementi Avenue 3 #01-183",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools LOT One Branch",
+              "outletAddress": "21 Choa Chu Kang Avenue 4 #03-09 Lot 1 Shoppers' Mall",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools New Upper Changi Branch",
+              "outletAddress": "Block 26 New Upper Changi Road #01-666/668",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools People's Park Centre (Chinatown) Branch",
+              "outletAddress": "101 Upper Cross Street #01-12 People's Park Centre",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Suntec City Branch",
+              "outletAddress": "3 Temasek Boulevard #B1-143 Suntec City",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Upper Boon Keng Branch",
+              "outletAddress": "Block 18 Upper Boon Keng Road #01-1149/1151",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            }
+          ]
         },
         {
           "group": 3,
