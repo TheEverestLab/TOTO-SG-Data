@@ -1,17 +1,17 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2026-12-02T14:39:36.542Z",
+  "lastUpdated": "2026-12-03T13:43:40.694Z",
   "periods": {
     "lastMonth": {
       "name": "Last Month",
       "days": 30,
       "gameType": "TOTO",
-      "totalDraws": 8,
+      "totalDraws": 9,
       "dateRange": {
         "start": "2026-11-05",
-        "end": "2026-11-30"
+        "end": "2026-12-03"
       },
-      "averageFrequency": 0.9795918367346939,
+      "averageFrequency": 1.1020408163265305,
       "hotNumbers": [
         {
           "number": 24,
@@ -25,6 +25,13 @@
           "frequency": 3,
           "lastSeenDate": "2026-11-16",
           "lastSeenDrawNumber": 4235,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 34,
+          "frequency": 3,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -49,38 +56,31 @@
           "gameType": "TOTO"
         },
         {
+          "number": 6,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 8,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 9,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
           "number": 17,
           "frequency": 2,
           "lastSeenDate": "2026-11-26",
           "lastSeenDrawNumber": 4238,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 27,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-23",
-          "lastSeenDrawNumber": 4237,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 34,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 37,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-23",
-          "lastSeenDrawNumber": 4237,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 40,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-09",
-          "lastSeenDrawNumber": 4233,
           "gameType": "TOTO"
         }
       ],
@@ -266,9 +266,9 @@
         },
         {
           "number": 6,
-          "frequency": 1,
-          "lastSeenDate": "2026-11-05",
-          "lastSeenDrawNumber": 4232,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -280,16 +280,16 @@
         },
         {
           "number": 8,
-          "frequency": 1,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
           "number": 9,
-          "frequency": 1,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -378,9 +378,9 @@
         },
         {
           "number": 22,
-          "frequency": 1,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -462,9 +462,9 @@
         },
         {
           "number": 34,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 3,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -546,9 +546,9 @@
         },
         {
           "number": 46,
-          "frequency": 1,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 2,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -578,18 +578,25 @@
       "name": "Last 3 Months",
       "days": 90,
       "gameType": "TOTO",
-      "totalDraws": 25,
+      "totalDraws": 26,
       "dateRange": {
         "start": "2026-09-07",
-        "end": "2026-11-30"
+        "end": "2026-12-03"
       },
-      "averageFrequency": 3.061224489795918,
+      "averageFrequency": 3.183673469387755,
       "hotNumbers": [
         {
           "number": 48,
           "frequency": 7,
           "lastSeenDate": "2026-11-30",
           "lastSeenDrawNumber": 4239,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 8,
+          "frequency": 6,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -614,10 +621,10 @@
           "gameType": "TOTO"
         },
         {
-          "number": 8,
+          "number": 9,
           "frequency": 5,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -635,21 +642,14 @@
           "gameType": "TOTO"
         },
         {
+          "number": 34,
+          "frequency": 5,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
           "number": 5,
-          "frequency": 4,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 7,
-          "frequency": 4,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 9,
           "frequency": 4,
           "lastSeenDate": "2026-11-30",
           "lastSeenDrawNumber": 4239,
@@ -714,17 +714,17 @@
           "gameType": "TOTO"
         },
         {
-          "number": 46,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
-          "gameType": "TOTO"
-        },
-        {
           "number": 45,
           "frequency": 2,
           "lastSeenDate": "2026-11-05",
           "lastSeenDrawNumber": 4232,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 44,
+          "frequency": 2,
+          "lastSeenDate": "2026-11-12",
+          "lastSeenDrawNumber": 4234,
           "gameType": "TOTO"
         }
       ],
@@ -838,9 +838,9 @@
         },
         {
           "number": 6,
-          "frequency": 3,
-          "lastSeenDate": "2026-11-05",
-          "lastSeenDrawNumber": 4232,
+          "frequency": 4,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -852,16 +852,16 @@
         },
         {
           "number": 8,
-          "frequency": 5,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "frequency": 6,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
           "number": 9,
-          "frequency": 4,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
+          "frequency": 5,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -950,9 +950,9 @@
         },
         {
           "number": 22,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "frequency": 3,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1034,9 +1034,9 @@
         },
         {
           "number": 34,
-          "frequency": 4,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 5,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1118,9 +1118,9 @@
         },
         {
           "number": 46,
-          "frequency": 2,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 3,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1150,12 +1150,12 @@
       "name": "Last 6 Months",
       "days": 180,
       "gameType": "TOTO",
-      "totalDraws": 51,
+      "totalDraws": 52,
       "dateRange": {
         "start": "2026-06-08",
-        "end": "2026-11-30"
+        "end": "2026-12-03"
       },
-      "averageFrequency": 6.244897959183674,
+      "averageFrequency": 6.36734693877551,
       "hotNumbers": [
         {
           "number": 39,
@@ -1165,10 +1165,24 @@
           "gameType": "TOTO"
         },
         {
+          "number": 8,
+          "frequency": 10,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
           "number": 11,
           "frequency": 10,
           "lastSeenDate": "2026-10-26",
           "lastSeenDrawNumber": 4229,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 22,
+          "frequency": 10,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1193,17 +1207,10 @@
           "gameType": "TOTO"
         },
         {
-          "number": 8,
+          "number": 9,
           "frequency": 9,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 22,
-          "frequency": 9,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1218,13 +1225,6 @@
           "frequency": 9,
           "lastSeenDate": "2026-11-23",
           "lastSeenDrawNumber": 4237,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 9,
-          "frequency": 8,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
           "gameType": "TOTO"
         }
       ],
@@ -1410,9 +1410,9 @@
         },
         {
           "number": 6,
-          "frequency": 6,
-          "lastSeenDate": "2026-11-05",
-          "lastSeenDrawNumber": 4232,
+          "frequency": 7,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1424,16 +1424,16 @@
         },
         {
           "number": 8,
-          "frequency": 9,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "frequency": 10,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
           "number": 9,
-          "frequency": 8,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
+          "frequency": 9,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1522,9 +1522,9 @@
         },
         {
           "number": 22,
-          "frequency": 9,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "frequency": 10,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1606,9 +1606,9 @@
         },
         {
           "number": 34,
-          "frequency": 6,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 7,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1690,9 +1690,9 @@
         },
         {
           "number": 46,
-          "frequency": 8,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 9,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1722,18 +1722,25 @@
       "name": "Last Year",
       "days": 365,
       "gameType": "TOTO",
-      "totalDraws": 104,
+      "totalDraws": 105,
       "dateRange": {
         "start": "2025-12-04",
-        "end": "2026-11-30"
+        "end": "2026-12-03"
       },
-      "averageFrequency": 12.73469387755102,
+      "averageFrequency": 12.857142857142858,
       "hotNumbers": [
         {
           "number": 11,
           "frequency": 18,
           "lastSeenDate": "2026-10-26",
           "lastSeenDrawNumber": 4229,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 22,
+          "frequency": 18,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1765,10 +1772,10 @@
           "gameType": "TOTO"
         },
         {
-          "number": 22,
+          "number": 8,
           "frequency": 17,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1779,24 +1786,17 @@
           "gameType": "TOTO"
         },
         {
-          "number": 8,
-          "frequency": 16,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 23,
-          "frequency": 16,
-          "lastSeenDate": "2026-10-26",
-          "lastSeenDrawNumber": 4229,
-          "gameType": "TOTO"
-        },
-        {
           "number": 46,
+          "frequency": 17,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 6,
           "frequency": 16,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         }
       ],
@@ -1982,9 +1982,9 @@
         },
         {
           "number": 6,
-          "frequency": 15,
-          "lastSeenDate": "2026-11-05",
-          "lastSeenDrawNumber": 4232,
+          "frequency": 16,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -1996,16 +1996,16 @@
         },
         {
           "number": 8,
-          "frequency": 16,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "frequency": 17,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
           "number": 9,
-          "frequency": 13,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
+          "frequency": 14,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2094,9 +2094,9 @@
         },
         {
           "number": 22,
-          "frequency": 17,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "frequency": 18,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2178,9 +2178,9 @@
         },
         {
           "number": 34,
-          "frequency": 11,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 12,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2262,9 +2262,9 @@
         },
         {
           "number": 46,
-          "frequency": 16,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 17,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2294,12 +2294,12 @@
       "name": "All Time",
       "days": null,
       "gameType": "TOTO",
-      "totalDraws": 408,
+      "totalDraws": 409,
       "dateRange": {
         "start": "2023-01-06",
-        "end": "2026-11-30"
+        "end": "2026-12-03"
       },
-      "averageFrequency": 49.95918367346939,
+      "averageFrequency": 50.08163265306123,
       "hotNumbers": [
         {
           "number": 37,
@@ -2317,9 +2317,16 @@
         },
         {
           "number": 22,
-          "frequency": 61,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "frequency": 62,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
+          "gameType": "TOTO"
+        },
+        {
+          "number": 34,
+          "frequency": 62,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2327,13 +2334,6 @@
           "frequency": 61,
           "lastSeenDate": "2026-11-19",
           "lastSeenDrawNumber": 4236,
-          "gameType": "TOTO"
-        },
-        {
-          "number": 34,
-          "frequency": 61,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
           "gameType": "TOTO"
         },
         {
@@ -2366,9 +2366,9 @@
         },
         {
           "number": 8,
-          "frequency": 55,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "frequency": 56,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         }
       ],
@@ -2554,9 +2554,9 @@
         },
         {
           "number": 6,
-          "frequency": 49,
-          "lastSeenDate": "2026-11-05",
-          "lastSeenDrawNumber": 4232,
+          "frequency": 50,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2568,16 +2568,16 @@
         },
         {
           "number": 8,
-          "frequency": 55,
-          "lastSeenDate": "2026-11-19",
-          "lastSeenDrawNumber": 4236,
+          "frequency": 56,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
           "number": 9,
-          "frequency": 46,
-          "lastSeenDate": "2026-11-30",
-          "lastSeenDrawNumber": 4239,
+          "frequency": 47,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2666,9 +2666,9 @@
         },
         {
           "number": 22,
-          "frequency": 61,
-          "lastSeenDate": "2026-11-16",
-          "lastSeenDrawNumber": 4235,
+          "frequency": 62,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2750,9 +2750,9 @@
         },
         {
           "number": 34,
-          "frequency": 61,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 62,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
@@ -2834,9 +2834,9 @@
         },
         {
           "number": 46,
-          "frequency": 51,
-          "lastSeenDate": "2026-11-26",
-          "lastSeenDrawNumber": 4238,
+          "frequency": 52,
+          "lastSeenDate": "2026-12-03",
+          "lastSeenDrawNumber": 4240,
           "gameType": "TOTO"
         },
         {
