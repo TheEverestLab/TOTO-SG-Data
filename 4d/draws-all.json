@@ -1,8 +1,81 @@
 {
   "gameType": "4D",
-  "lastUpdated": "2026-12-02T19:48:16.474+08:00",
-  "totalDraws": 612,
+  "lastUpdated": "2026-12-05T18:50:24.175+08:00",
+  "totalDraws": 613,
   "draws": [
+    {
+      "id": "4D-5570",
+      "gameType": "4D",
+      "drawNumber": 5570,
+      "drawDate": "2026-12-05",
+      "winningNumbers": [
+        5635
+      ],
+      "firstPrize": "5635",
+      "secondPrize": "9875",
+      "thirdPrize": "0634",
+      "starterPrizes": [
+        "0263",
+        "1427",
+        "2331",
+        "2347",
+        "3534",
+        "4225",
+        "4997",
+        "8960",
+        "9334",
+        "9506"
+      ],
+      "consolationPrizes": [
+        "0713",
+        "1722",
+        "2260",
+        "2984",
+        "3927",
+        "4339",
+        "5198",
+        "6527",
+        "7357",
+        "8132"
+      ],
+      "prizes": [
+        {
+          "group": 1,
+          "prizeType": "1st Prize",
+          "prizeAmount": 2000,
+          "numberOfWinners": 1,
+          "shareAmount": 2000
+        },
+        {
+          "group": 2,
+          "prizeType": "2nd Prize",
+          "prizeAmount": 1000,
+          "numberOfWinners": 1,
+          "shareAmount": 1000
+        },
+        {
+          "group": 3,
+          "prizeType": "3rd Prize",
+          "prizeAmount": 490,
+          "numberOfWinners": 1,
+          "shareAmount": 490
+        },
+        {
+          "group": 4,
+          "prizeType": "Starter Prize",
+          "prizeAmount": 250,
+          "numberOfWinners": 10,
+          "shareAmount": 250
+        },
+        {
+          "group": 5,
+          "prizeType": "Consolation Prize",
+          "prizeAmount": 60,
+          "numberOfWinners": 10,
+          "shareAmount": 60
+        }
+      ]
+    },
     {
       "id": "4D-5569",
       "gameType": "4D",
@@ -44673,7 +44746,7 @@
     }
   ],
   "nextDraw": {
-    "nextDrawDate": "Sat, 5 Dec 2026",
+    "nextDrawDate": "Sun, 6 Dec 2026",
     "nextDrawTime": "18:30",
     "nextDrawEstimatedJackpot": null
   }
