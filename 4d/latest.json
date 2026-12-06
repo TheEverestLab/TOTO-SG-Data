@@ -1,41 +1,41 @@
 {
   "gameType": "4D",
-  "lastUpdated": "2026-12-05T18:50:24.175+08:00",
+  "lastUpdated": "2026-12-06T18:51:37.666+08:00",
   "draws": [
     {
-      "id": "4D-5570",
+      "id": "4D-5571",
       "gameType": "4D",
-      "drawNumber": 5570,
-      "drawDate": "2026-12-05",
+      "drawNumber": 5571,
+      "drawDate": "2026-12-06",
       "winningNumbers": [
-        5635
+        437
       ],
-      "firstPrize": "5635",
-      "secondPrize": "9875",
-      "thirdPrize": "0634",
+      "firstPrize": "0437",
+      "secondPrize": "2021",
+      "thirdPrize": "5219",
       "starterPrizes": [
-        "0263",
-        "1427",
-        "2331",
-        "2347",
-        "3534",
-        "4225",
-        "4997",
-        "8960",
-        "9334",
-        "9506"
+        "2319",
+        "2327",
+        "3989",
+        "4200",
+        "5666",
+        "7162",
+        "7356",
+        "7624",
+        "7988",
+        "9717"
       ],
       "consolationPrizes": [
-        "0713",
-        "1722",
-        "2260",
-        "2984",
-        "3927",
-        "4339",
-        "5198",
-        "6527",
-        "7357",
-        "8132"
+        "0972",
+        "1903",
+        "2128",
+        "2322",
+        "2643",
+        "2890",
+        "4494",
+        "6070",
+        "7336",
+        "9236"
       ],
       "prizes": [
         {
@@ -77,7 +77,7 @@
     }
   ],
   "nextDraw": {
-    "nextDrawDate": "Sun, 6 Dec 2026",
+    "nextDrawDate": "Wed, 9 Dec 2026",
     "nextDrawTime": "18:30",
     "nextDrawEstimatedJackpot": null
   }
