@@ -1,6 +1,6 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2026-12-10T18:42:12.055+08:00",
+  "lastUpdated": "2026-12-10T19:11:15.754+08:00",
   "draws": [
     {
       "id": "TOTO-4242",
@@ -16,9 +16,194 @@
         39
       ],
       "additionalNumber": 18,
-      "jackpotAmount": 0,
-      "resultsStatus": "partial",
-      "prizes": []
+      "jackpotAmount": 2983561,
+      "resultsStatus": "final",
+      "prizes": [
+        {
+          "group": 1,
+          "prizeType": "Group 1",
+          "prizeAmount": 2983561,
+          "numberOfWinners": 1,
+          "shareAmount": 2983561,
+          "winningOutlets": [
+            {
+              "outletName": "NTUC FairPrice Marsiling MRT Station",
+              "outletAddress": "71 Woodlands Avenue 3 #01-01 Marsiling MRT",
+              "betType": "System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "prizeType": "Group 2",
+          "prizeAmount": 360745,
+          "numberOfWinners": 7,
+          "shareAmount": 51535,
+          "winningOutlets": [
+            {
+              "outletName": "Fatt Chye Heng Trading",
+              "outletAddress": "Block 7 Hougang Avenue 3 #01-48",
+              "betType": "QuickPick System 8",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Dawn Florist",
+              "outletAddress": "Aljunied Avenue 2 - Block 119 Aljunied Avenue 2 #01-78",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Cold Storage Compass One",
+              "outletAddress": "1 Sengkang Square #B1-25 Compass One",
+              "betType": "System 8",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "Ordinary",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "Ordinary",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Online",
+              "shareCount": null
+            },
+            {
+              "outletName": "Evercool Engineering",
+              "outletAddress": "Block 95 Lorong 4 Toa Payoh #01-50",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": 2
+            },
+            {
+              "outletName": "Cold Storage Compass One",
+              "outletAddress": "1 Sengkang Square #B1-25 Compass One",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Giant Beauty World Centre",
+              "outletAddress": "144 Upper Bukit Timah Road #B1-01 Beauty World Centre",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Mee Lee Cheong Pte. Ltd.",
+              "outletAddress": "Block 139 Tampines Street 11 #01-88",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Limbang Shopping Centre",
+              "outletAddress": "533 Choa Chu Kang Street 51 #01-01 Limbang Shopping Centre",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Prime Keat Hong",
+              "outletAddress": "Block 253 Choa Chu Kang Avenue 1 #B1-07 to 10",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Seah Geok Eng Agency",
+              "outletAddress": "Rivervale Plaza - 118 Rivervale Drive #01-15 Rivervale Plaza",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Bencoolen Branch",
+              "outletAddress": "180 Bencoolen Street #01-59 The Bencoolen",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Cheong Chin Nam Road Branch",
+              "outletAddress": "5 Cheong Chin Nam Road",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Toa Payoh Lorong 8 Branch",
+              "outletAddress": "Block 212 Toa Payoh Lorong 8 #01-39",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "prizeType": "Group 3",
+          "prizeAmount": 1320,
+          "numberOfWinners": 188,
+          "shareAmount": 1320,
+          "winningOutlets": []
+        },
+        {
+          "group": 4,
+          "prizeType": "Group 4",
+          "prizeAmount": 243,
+          "numberOfWinners": 557,
+          "shareAmount": 243,
+          "winningOutlets": []
+        },
+        {
+          "group": 5,
+          "prizeType": "Group 5",
+          "prizeAmount": 50,
+          "numberOfWinners": 7549,
+          "shareAmount": 50,
+          "winningOutlets": []
+        },
+        {
+          "group": 6,
+          "prizeType": "Group 6",
+          "prizeAmount": 25,
+          "numberOfWinners": 11959,
+          "shareAmount": 25,
+          "winningOutlets": []
+        },
+        {
+          "group": 7,
+          "prizeType": "Group 7",
+          "prizeAmount": 10,
+          "numberOfWinners": 134230,
+          "shareAmount": 10,
+          "winningOutlets": []
+        }
+      ]
     }
   ],
   "nextDraw": {
