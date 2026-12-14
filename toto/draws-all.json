@@ -1,6 +1,6 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2026-12-14T18:40:58.827+08:00",
+  "lastUpdated": "2026-12-14T19:11:22.087+08:00",
   "totalDraws": 412,
   "draws": [
     {
@@ -17,9 +17,95 @@
         49
       ],
       "additionalNumber": 2,
-      "jackpotAmount": 0,
-      "resultsStatus": "partial",
-      "prizes": []
+      "jackpotAmount": 1267070,
+      "resultsStatus": "final",
+      "prizes": [
+        {
+          "group": 1,
+          "prizeType": "Group 1",
+          "prizeAmount": 0,
+          "numberOfWinners": 0,
+          "shareAmount": 0,
+          "winningOutlets": []
+        },
+        {
+          "group": 2,
+          "prizeType": "Group 2",
+          "prizeAmount": 266752,
+          "numberOfWinners": 4,
+          "shareAmount": 66688,
+          "winningOutlets": [
+            {
+              "outletName": "Evercool Engineering",
+              "outletAddress": "Block 95 Lorong 4 Toa Payoh #01-50",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Cheng Chew Wah Agency",
+              "outletAddress": "Marine Terrace - Block 58 Marine Terrace #01-47",
+              "betType": "System 9",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Toa Payoh Lorong 4 Branch",
+              "outletAddress": "Block 85 Toa Payoh Lorong 4 #01-340",
+              "betType": "System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "prizeType": "Group 3",
+          "prizeAmount": 1853,
+          "numberOfWinners": 99,
+          "shareAmount": 1853,
+          "winningOutlets": []
+        },
+        {
+          "group": 4,
+          "prizeType": "Group 4",
+          "prizeAmount": 303,
+          "numberOfWinners": 331,
+          "shareAmount": 303,
+          "winningOutlets": []
+        },
+        {
+          "group": 5,
+          "prizeType": "Group 5",
+          "prizeAmount": 50,
+          "numberOfWinners": 6872,
+          "shareAmount": 50,
+          "winningOutlets": []
+        },
+        {
+          "group": 6,
+          "prizeType": "Group 6",
+          "prizeAmount": 25,
+          "numberOfWinners": 9329,
+          "shareAmount": 25,
+          "winningOutlets": []
+        },
+        {
+          "group": 7,
+          "prizeType": "Group 7",
+          "prizeAmount": 10,
+          "numberOfWinners": 119046,
+          "shareAmount": 10,
+          "winningOutlets": []
+        }
+      ]
     },
     {
       "id": "TOTO-4242",
@@ -61282,8 +61368,8 @@
     }
   ],
   "nextDraw": {
-    "nextDrawDate": "Mon, 14 Dec 2026",
+    "nextDrawDate": "Thu, 17 Dec 2026",
     "nextDrawTime": "18:30",
-    "nextDrawEstimatedJackpot": 1000000
+    "nextDrawEstimatedJackpot": 2500000
   }
 }
