@@ -1,8 +1,26 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2026-12-14T19:11:22.087+08:00",
-  "totalDraws": 412,
+  "lastUpdated": "2026-12-17T18:45:15.847+08:00",
+  "totalDraws": 413,
   "draws": [
+    {
+      "id": "TOTO-4244",
+      "gameType": "TOTO",
+      "drawNumber": 4244,
+      "drawDate": "2026-12-17",
+      "winningNumbers": [
+        6,
+        11,
+        22,
+        25,
+        35,
+        39
+      ],
+      "additionalNumber": 29,
+      "jackpotAmount": 0,
+      "resultsStatus": "partial",
+      "prizes": []
+    },
     {
       "id": "TOTO-4243",
       "gameType": "TOTO",
