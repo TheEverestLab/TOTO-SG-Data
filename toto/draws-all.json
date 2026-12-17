@@ -1,6 +1,6 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2026-12-17T18:45:15.847+08:00",
+  "lastUpdated": "2026-12-17T19:14:11.594+08:00",
   "totalDraws": 413,
   "draws": [
     {
@@ -17,9 +17,229 @@
         39
       ],
       "additionalNumber": 29,
-      "jackpotAmount": 0,
-      "resultsStatus": "partial",
-      "prizes": []
+      "jackpotAmount": 2970872,
+      "resultsStatus": "final",
+      "prizes": [
+        {
+          "group": 1,
+          "prizeType": "Group 1",
+          "prizeAmount": 2970872,
+          "numberOfWinners": 2,
+          "shareAmount": 1485436,
+          "winningOutlets": [
+            {
+              "outletName": "Delisia Agency Pte Ltd",
+              "outletAddress": "149 Rochor Road #B1-26 Fu Lu Shou Complex",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "NTUC FairPrice Serangoon North Avenue 1",
+              "outletAddress": "Block 152B Serangoon North Avenue 1 #01-384",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "prizeType": "Group 2",
+          "prizeAmount": 358695,
+          "numberOfWinners": 3,
+          "shareAmount": 119565,
+          "winningOutlets": [
+            {
+              "outletName": "Singapore Pools People's Park Centre (Chinatown) Branch",
+              "outletAddress": "101 Upper Cross Street #01-12 People's Park Centre",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Siglap Branch",
+              "outletAddress": "697B East Coast Road",
+              "betType": "System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Online",
+              "shareCount": null
+            },
+            {
+              "outletName": "Chop Yeo Thong Heng",
+              "outletAddress": "Block 76 Circuit Road, #01-05",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": 2
+            },
+            {
+              "outletName": "Singapore Pools Yishun N1 Branch",
+              "outletAddress": "Block 101 Yishun Avenue 5 #01-37",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": 2
+            },
+            {
+              "outletName": "Delisia Agency Pte Ltd",
+              "outletAddress": "149 Rochor Road #B1-26 Fu Lu Shou Complex",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Fatt Chye Heng Trading",
+              "outletAddress": "Block 7 Hougang Avenue 3 #01-48",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Gerk Chwee Trading",
+              "outletAddress": "4 Kensington Park Road",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Goh Geok Kwee Agency",
+              "outletAddress": "Bukit Merah - Block 124 Bukit Merah Lane 1 #01-148",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Kim Chwee Trading",
+              "outletAddress": "Block 256 Jurong East Street 24 #01-385",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Livewire Singapore Pools",
+              "outletAddress": "210 Middle Road #01-01 Singapore Pools Building",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Bedok North Street 4",
+              "outletAddress": "Block 89 Bedok North Street 4 #01-77/79",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "NTUC FairPrice Lorong 4 Toa Payoh",
+              "outletAddress": "Block 192 Lorong 4 Toa Payoh #01-670/672",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Seah Geok Eng Agency",
+              "outletAddress": "Rivervale Plaza - 118 Rivervale Drive #01-15 Rivervale Plaza",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Ang Mo Kio N6 Branch",
+              "outletAddress": "Block 630 Ang Mo Kio Avenue 4 #01-968",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Hougang N2 Branch",
+              "outletAddress": "Block 211 Hougang Street 21 #01-309",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Jurong West N4 Branch",
+              "outletAddress": "Block 498 Jurong West Street 41 #01-472",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Jurong West N5 Branch",
+              "outletAddress": "Block 508 Jurong West Street 52 #01-166",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Tampines N4 Branch",
+              "outletAddress": "Block 481 Tampines Street 44 #01-277",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Toa Payoh Lorong 8 Branch",
+              "outletAddress": "Block 212 Toa Payoh Lorong 8 #01-39",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            },
+            {
+              "outletName": "Singapore Pools Woodlands 888 Branch",
+              "outletAddress": "888 Woodlands Drive 50 #01-711 888 Plaza",
+              "betType": "iTOTO - System 12",
+              "purchaseMethod": "Retail",
+              "shareCount": null
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "prizeType": "Group 3",
+          "prizeAmount": 1073,
+          "numberOfWinners": 230,
+          "shareAmount": 1073,
+          "winningOutlets": []
+        },
+        {
+          "group": 4,
+          "prizeType": "Group 4",
+          "prizeAmount": 291,
+          "numberOfWinners": 463,
+          "shareAmount": 291,
+          "winningOutlets": []
+        },
+        {
+          "group": 5,
+          "prizeType": "Group 5",
+          "prizeAmount": 50,
+          "numberOfWinners": 9149,
+          "shareAmount": 50,
+          "winningOutlets": []
+        },
+        {
+          "group": 6,
+          "prizeType": "Group 6",
+          "prizeAmount": 25,
+          "numberOfWinners": 11672,
+          "shareAmount": 25,
+          "winningOutlets": []
+        },
+        {
+          "group": 7,
+          "prizeType": "Group 7",
+          "prizeAmount": 10,
+          "numberOfWinners": 154787,
+          "shareAmount": 10,
+          "winningOutlets": []
+        }
+      ]
     },
     {
       "id": "TOTO-4243",
