@@ -1,6 +1,6 @@
 {
   "gameType": "4D",
-  "lastUpdated": "2026-12-16T23:36:33.921Z",
+  "lastUpdated": "2026-12-17T21:32:55.406Z",
   "periods": {
     "lastMonth": {
       "name": "Last Month",
@@ -604,79 +604,79 @@
       "name": "Last 6 Months",
       "days": 180,
       "gameType": "4D",
-      "totalDraws": 78,
+      "totalDraws": 77,
       "dateRange": {
-        "start": "2026-06-20",
+        "start": "2026-06-21",
         "end": "2026-12-16"
       },
-      "averageFrequency": 717.2,
+      "averageFrequency": 708,
       "hotNumbers": [
         {
           "number": 7,
-          "frequency": 755,
+          "frequency": 751,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 748,
-          "lastSeenDate": "2026-12-16",
-          "lastSeenDrawNumber": 5575,
-          "gameType": "4D"
-        },
-        {
-          "number": 6,
-          "frequency": 734,
+          "frequency": 737,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 729,
+          "frequency": 721,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
-          "number": 1,
-          "frequency": 724,
-          "lastSeenDate": "2026-12-16",
-          "lastSeenDrawNumber": 5575,
-          "gameType": "4D"
-        },
-        {
-          "number": 9,
-          "frequency": 720,
-          "lastSeenDate": "2026-12-16",
-          "lastSeenDrawNumber": 5575,
-          "gameType": "4D"
-        },
-        {
-          "number": 0,
+          "number": 6,
           "frequency": 717,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
+          "number": 1,
+          "frequency": 716,
+          "lastSeenDate": "2026-12-16",
+          "lastSeenDrawNumber": 5575,
+          "gameType": "4D"
+        },
+        {
+          "number": 9,
+          "frequency": 712,
+          "lastSeenDate": "2026-12-16",
+          "lastSeenDrawNumber": 5575,
+          "gameType": "4D"
+        },
+        {
+          "number": 0,
+          "frequency": 708,
+          "lastSeenDate": "2026-12-16",
+          "lastSeenDrawNumber": 5575,
+          "gameType": "4D"
+        },
+        {
           "number": 8,
-          "frequency": 694,
+          "frequency": 684,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 683,
+          "frequency": 676,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 668,
+          "frequency": 658,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -685,70 +685,70 @@
       "coldNumbers": [
         {
           "number": 4,
-          "frequency": 668,
+          "frequency": 658,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 683,
+          "frequency": 676,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 694,
+          "frequency": 684,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 0,
-          "frequency": 717,
+          "frequency": 708,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 720,
+          "frequency": 712,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 724,
-          "lastSeenDate": "2026-12-16",
-          "lastSeenDrawNumber": 5575,
-          "gameType": "4D"
-        },
-        {
-          "number": 3,
-          "frequency": 729,
+          "frequency": 716,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 6,
-          "frequency": 734,
+          "frequency": 717,
+          "lastSeenDate": "2026-12-16",
+          "lastSeenDrawNumber": 5575,
+          "gameType": "4D"
+        },
+        {
+          "number": 3,
+          "frequency": 721,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 748,
+          "frequency": 737,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 7,
-          "frequency": 755,
+          "frequency": 751,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -757,70 +757,70 @@
       "overdueNumbers": [
         {
           "number": 0,
-          "frequency": 717,
+          "frequency": 708,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 724,
+          "frequency": 716,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 748,
+          "frequency": 737,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 729,
+          "frequency": 721,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 668,
+          "frequency": 658,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 683,
+          "frequency": 676,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 6,
-          "frequency": 734,
+          "frequency": 717,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 7,
-          "frequency": 755,
+          "frequency": 751,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 694,
+          "frequency": 684,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 720,
+          "frequency": 712,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -829,70 +829,70 @@
       "allStatistics": [
         {
           "number": 0,
-          "frequency": 717,
+          "frequency": 708,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 724,
+          "frequency": 716,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 748,
+          "frequency": 737,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 729,
+          "frequency": 721,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 668,
+          "frequency": 658,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 683,
+          "frequency": 676,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 6,
-          "frequency": 734,
+          "frequency": 717,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 7,
-          "frequency": 755,
+          "frequency": 751,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 694,
+          "frequency": 684,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 720,
+          "frequency": 712,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -903,79 +903,79 @@
       "name": "Last Year",
       "days": 365,
       "gameType": "4D",
-      "totalDraws": 157,
+      "totalDraws": 156,
       "dateRange": {
-        "start": "2025-12-17",
+        "start": "2025-12-20",
         "end": "2026-12-16"
       },
-      "averageFrequency": 1443.6,
+      "averageFrequency": 1434.4,
       "hotNumbers": [
         {
           "number": 7,
-          "frequency": 1513,
+          "frequency": 1507,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 1489,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 1486,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 1482,
-          "lastSeenDate": "2026-12-16",
-          "lastSeenDrawNumber": 5575,
-          "gameType": "4D"
-        },
-        {
-          "number": 2,
-          "frequency": 1450,
+          "frequency": 1475,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 6,
-          "frequency": 1450,
+          "frequency": 1440,
+          "lastSeenDate": "2026-12-16",
+          "lastSeenDrawNumber": 5575,
+          "gameType": "4D"
+        },
+        {
+          "number": 2,
+          "frequency": 1438,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 0,
-          "frequency": 1432,
+          "frequency": 1428,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 1412,
+          "frequency": 1399,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 1364,
+          "frequency": 1352,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 1358,
+          "frequency": 1351,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -984,70 +984,70 @@
       "coldNumbers": [
         {
           "number": 5,
-          "frequency": 1358,
+          "frequency": 1351,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 1364,
+          "frequency": 1352,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 1412,
+          "frequency": 1399,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 0,
-          "frequency": 1432,
-          "lastSeenDate": "2026-12-16",
-          "lastSeenDrawNumber": 5575,
-          "gameType": "4D"
-        },
-        {
-          "number": 6,
-          "frequency": 1450,
+          "frequency": 1428,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 1450,
+          "frequency": 1438,
+          "lastSeenDate": "2026-12-16",
+          "lastSeenDrawNumber": 5575,
+          "gameType": "4D"
+        },
+        {
+          "number": 6,
+          "frequency": 1440,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 1482,
+          "frequency": 1475,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 1486,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 1489,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 7,
-          "frequency": 1513,
+          "frequency": 1507,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -1056,70 +1056,70 @@
       "overdueNumbers": [
         {
           "number": 0,
-          "frequency": 1432,
+          "frequency": 1428,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 1489,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 1450,
+          "frequency": 1438,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 1482,
+          "frequency": 1475,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 1364,
+          "frequency": 1352,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 1358,
+          "frequency": 1351,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 6,
-          "frequency": 1450,
+          "frequency": 1440,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 7,
-          "frequency": 1513,
+          "frequency": 1507,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 1412,
+          "frequency": 1399,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 1486,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
@@ -1128,70 +1128,70 @@
       "allStatistics": [
         {
           "number": 0,
-          "frequency": 1432,
+          "frequency": 1428,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 1,
-          "frequency": 1489,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 2,
-          "frequency": 1450,
+          "frequency": 1438,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 3,
-          "frequency": 1482,
+          "frequency": 1475,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 4,
-          "frequency": 1364,
+          "frequency": 1352,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 5,
-          "frequency": 1358,
+          "frequency": 1351,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 6,
-          "frequency": 1450,
+          "frequency": 1440,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 7,
-          "frequency": 1513,
+          "frequency": 1507,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 8,
-          "frequency": 1412,
+          "frequency": 1399,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
         },
         {
           "number": 9,
-          "frequency": 1486,
+          "frequency": 1477,
           "lastSeenDate": "2026-12-16",
           "lastSeenDrawNumber": 5575,
           "gameType": "4D"
