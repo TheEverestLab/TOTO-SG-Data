@@ -1,8 +1,81 @@
 {
   "gameType": "4D",
-  "lastUpdated": "2026-12-16T18:49:07.276+08:00",
-  "totalDraws": 618,
+  "lastUpdated": "2026-12-19T18:50:44.852+08:00",
+  "totalDraws": 619,
   "draws": [
+    {
+      "id": "4D-5576",
+      "gameType": "4D",
+      "drawNumber": 5576,
+      "drawDate": "2026-12-19",
+      "winningNumbers": [
+        6324
+      ],
+      "firstPrize": "6324",
+      "secondPrize": "2825",
+      "thirdPrize": "1999",
+      "starterPrizes": [
+        "0088",
+        "0719",
+        "1075",
+        "2140",
+        "3329",
+        "5070",
+        "5325",
+        "5528",
+        "7828",
+        "9731"
+      ],
+      "consolationPrizes": [
+        "0698",
+        "1782",
+        "2717",
+        "3243",
+        "4163",
+        "4880",
+        "6181",
+        "6216",
+        "6665",
+        "6965"
+      ],
+      "prizes": [
+        {
+          "group": 1,
+          "prizeType": "1st Prize",
+          "prizeAmount": 2000,
+          "numberOfWinners": 1,
+          "shareAmount": 2000
+        },
+        {
+          "group": 2,
+          "prizeType": "2nd Prize",
+          "prizeAmount": 1000,
+          "numberOfWinners": 1,
+          "shareAmount": 1000
+        },
+        {
+          "group": 3,
+          "prizeType": "3rd Prize",
+          "prizeAmount": 490,
+          "numberOfWinners": 1,
+          "shareAmount": 490
+        },
+        {
+          "group": 4,
+          "prizeType": "Starter Prize",
+          "prizeAmount": 250,
+          "numberOfWinners": 10,
+          "shareAmount": 250
+        },
+        {
+          "group": 5,
+          "prizeType": "Consolation Prize",
+          "prizeAmount": 60,
+          "numberOfWinners": 10,
+          "shareAmount": 60
+        }
+      ]
+    },
     {
       "id": "4D-5575",
       "gameType": "4D",
@@ -45111,7 +45184,7 @@
     }
   ],
   "nextDraw": {
-    "nextDrawDate": "Sat, 19 Dec 2026",
+    "nextDrawDate": "Sun, 20 Dec 2026",
     "nextDrawTime": "18:30",
     "nextDrawEstimatedJackpot": null
   }
