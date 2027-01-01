@@ -1,6 +1,6 @@
 {
   "gameType": "TOTO",
-  "lastUpdated": "2027-01-01T22:35:59.727+08:00",
+  "lastUpdated": "2027-01-02T05:39:12.083+08:00",
   "totalDraws": 417,
   "draws": [
     {
@@ -26,7 +26,22 @@
           "prizeAmount": 5395188,
           "numberOfWinners": 3,
           "shareAmount": 1798396,
-          "winningOutlets": []
+          "winningOutlets": [
+            {
+              "outletName": "NTUC FairPrice Senja Road",
+              "outletAddress": "628 Senja Road #01-01 Senja Grand",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "Ordinary",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            }
+          ]
         },
         {
           "group": 2,
@@ -34,7 +49,78 @@
           "prizeAmount": 1135830,
           "numberOfWinners": 10,
           "shareAmount": 113583,
-          "winningOutlets": []
+          "winningOutlets": [
+            {
+              "outletName": "Chng Siow Eng Agency",
+              "outletAddress": "Elias Mall/ Block 625 Elias Road #01-326",
+              "betType": "QuickPick System 8",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Lim Heng Ee Trading Pte. Ltd.",
+              "outletAddress": "Block 16 Upper Boon Keng Road #01-1113",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "NTUC FairPrice Tiong Bahru Plaza",
+              "outletAddress": "302 Tiong Bahru Road #B1-01/02 Tiong Bahru Plaza",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Overseas Emporium (Private) Limited",
+              "outletAddress": "1 Park Road #02-70 People's Park Complex",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Potong Pasir Branch",
+              "outletAddress": "Block 148 Potong Pasir Avenue 1 #01-73",
+              "betType": "QuickPick System 7",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Delisia Agency Pte Ltd",
+              "outletAddress": "149 Rochor Road #B1-26 Fu Lu Shou Complex",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "NTUC FairPrice Hillion Mall",
+              "outletAddress": "17 Petir Road #B2-67 Hillion Mall",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Prime Keat Hong",
+              "outletAddress": "Block 253 Choa Chu Kang Avenue 1 #B1-07 to 10",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Tong Aik Huat",
+              "outletAddress": "Block 685 Hougang Street 61 #01-160",
+              "betType": "QuickPick Ordinary",
+              "purchaseMethod": "Retail",
+              "shareCount": 1
+            },
+            {
+              "outletName": "Singapore Pools Account",
+              "outletAddress": null,
+              "betType": "System 9",
+              "purchaseMethod": "Online",
+              "shareCount": 1
+            }
+          ]
         },
         {
           "group": 3,
@@ -61994,8 +62080,8 @@
     }
   ],
   "nextDraw": {
-    "nextDrawDate": "Fri, 01 Jan 2027",
-    "nextDrawTime": "21:30",
-    "nextDrawEstimatedJackpot": 5000000
+    "nextDrawDate": "Mon, 04 Jan 2027",
+    "nextDrawTime": "18:30",
+    "nextDrawEstimatedJackpot": 1000000
   }
 }
